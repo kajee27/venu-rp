@@ -1,0 +1,15 @@
+/* src/styles/components/Button.css */
+
+.customButton {
+    background-color: #1976d2;
+    color: #fff;
+    font-size: 16px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .customButton:hover {
+    background-color: #1565c0;
+  }
+  
