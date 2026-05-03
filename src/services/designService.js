@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:5000'; // Change to your Flask backend URL
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000';
 
 export const generateCustomDesign = async (imageData, prompt, colorTone, furniture) => {
     try {
